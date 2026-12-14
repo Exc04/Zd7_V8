@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_catalog">
+
+    <fragment
+        android:id="@+id/nav_catalog"
+        android:name="com.example.zd7_v8.ui.CatalogFragment"
+        android:label="Каталог" />
+
+    <fragment
+        android:id="@+id/nav_suppliers"
+        android:name="com.example.zd7_v8.ui.SuppliersFragment"
+        android:label="Поставщики" />
+
+    <fragment
+        android:id="@+id/nav_clients"
+        android:name="com.example.zd7_v8.ui.ClientsFragment"
+        android:label="Клиенты" />
+
+    <fragment
+        android:id="@+id/nav_parts"
+        android:name="com.example.zd7_v8.ui.PartsFragment"
+        android:label="Детали" />
+
+    <fragment
+        android:id="@+id/nav_orders"
+        android:name="com.example.zd7_v8.ui.OrdersFragment"
+        android:label="Заказы" />
+</navigation>
